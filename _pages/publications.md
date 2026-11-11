@@ -186,6 +186,10 @@ Wang, Tianwei Zhang, Yang Liu. BadEdit: Backdooring Large Language Models by Mod
 ---
 
 <p>
+<a class="media" href="https://ltl7155.github.io/404.html" target="_blank"><img src="https://ltl7155.github.io/images/pdf.png"></a>&nbsp; <b>(CCF A)[ICSE 2027]</b> EvoTest: Self-Evolving Agent for Test Suite Generation with Repository Context.
+</p>
+
+<p>
 <a class="media" href="https://ltl7155.github.io/404.html" target="_blank"><img src="https://ltl7155.github.io/images/pdf.png"></a>&nbsp; <b>(CCF A)[TOSEM 2026]</b> Yang, Bo; Zhang, Xiao; Sun, Weisong; Ma, Guohao; Liu, Han; Yang, Xiaowei; Xiong, Qian; Zhang, Yiran; Li, Tianlin; Liu, Yang; Jin, Zhi.  KGMACG: Knowledge-Guided Multi-Agent Orchestration for Scalable Application-Level Code Generation.
 </p>
 
